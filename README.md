@@ -4,6 +4,15 @@
 <p align="center">   <img src="images/bannerTop.gif" width="100%" alt="Welcome to my corner of the wired"> </p>
 
 <h1 align="center">HI, I'M BELMA!</h1>
+<p align="center">
+ ⢠⡎⠛⢧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⠟⠻⡄<br>
+⢸⡆⠠⠈⠷⢄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⡾⠋⠀⢀⡓<br>
+⠈⢹⣄⠀⠀⠀⠉⠛⠛⠧⠢⣄⠀⠀⠀⠀⢀⡴⠦⠚⠛⠉⠁⠂⠀⣴⡞⠁<br>
+⠀⢸⠃⠀⠀⠀⠀⢀⢂⣀⠆⠉⢷⡀⠀⡼⠋⠰⢀⣀⢀⠀⠀⠀⠀⠀⣧⠀<br>
+⠀⠘⢳⢤⣦⠀⠀⢴⠎⠍⠀⠂⢸⡇⢸⡆⠈⠨⠩⠉⣦⠁⠀⣶⣶⠶⠃⠀<br>
+⠀⠀⠀⠀⢻⢄⣠⣼⣧⠀⠀⣀⡾⠁⠀⢻⣄⠀⠀⣠⣿⣄⣠⡿⠀⠀⠀⠀<br>
+⠀⠀⠀⠀⠀⠀⠀⠀⠈⠋⠛⠉⠀⠀⠀⠀⠈⠙⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀<br>
+</p>
 
 <p align="center">
  <i>A Developer's Mindset with a Designer's Perspective.</i>
