@@ -1,147 +1,207 @@
-<!-- HEADER -->
-<p align="center">
-  <img src="images/1797368081957735.gif" width="100%" alt="Y2K inspired banner">
-</p>
 
-<!-- INTRO -->
-<h1 align="center">HELLO, I'M BELMA.</h1>
+<!-- ==================== HEADER ==================== -->
 
-<p align="center">
-  <i>A Developer's Mindset with a Designer's Perspective.</i>
-</p>
+<p align="center">   <img src="images/bannerTop.gif" width="100%" alt="Welcome to my corner of the wired"> </p>
+
+<h1 align="center">HI, I'M BELMA!</h1>
 
 <p align="center">
-  SOFTWARE ENGINEERING&nbsp; / &nbsp;CREATIVE THINKING&nbsp; / &nbsp;PROBLEM SOLVING
+ <i>A Developer's Mindset with a Designer's Perspective.</i>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/belmaibrahimagic">LINKEDIN</a>
-  &nbsp; // &nbsp;
-  <a href="https://github.com/IbrBelma">GITHUB</a>
+ <sub>
+   SOFTWARE ENGINEERING &nbsp; / &nbsp;
+   CREATIVE THINKING &nbsp; / &nbsp;
+   PROBLEM SOLVING
+ </sub>
+</p>
+
+<p align="center">
+  <a href="[https://linkedin.com/in/belmaibrahimagic](https://linkedin.com/in/belmaibrahimagic)">LINKEDIN</a>
+  &nbsp; ✦ &nbsp;
+  <a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">GITHUB</a>
 </p>
 
 ---
 
-<!-- ABOUT ME: TWO COLUMNS -->
+<!-- ==================== ABOUT ME ==================== -->
+
+<h2>01 / ABOUT ME <sub>✦</sub></h2>
+
 <table>
-  <tr>
-    <td width="42%" align="center" valign="middle">
-      <img src="images/viber_image_2026-12-15_21-38-25-066.jpg" width="100%" alt="My workspace">
-      <br>
-      <sub>MY WORKSPACE // MY LITTLE CORNER OF THE WIRED</sub>
-    </td>
-    <td width="58%" valign="middle">
-      <h2>01 / ABOUT ME</h2>
-      I'm a Software Engineering student at the University of Zenica, 
-      interested in building practical digital solutions and exploring the 
-      intersection of technology and creativity.
-      <br><br>
-      My experience includes working on web and mobile applications, database functionality, 
-      and collaborative software projects.
-      <br><br>
-      I enjoy understanding how things work, experimenting with new ideas, 
-      and turning concepts into functional products.
-    </td>
-  </tr>
+<tr>
+<td width="58%" valign="middle">
+
+I'm a **Software Engineering student at the University of Zenica**, interested in building practical digital solutions and exploring the intersection of technology and creativity.
+
+My experience comes from university projects, collaborative development, and exploring different areas of software engineering — from web and mobile applications to databases and application design.
+
+I enjoy approaching problems from different perspectives, learning how systems work, and turning ideas into functional products.
+
+Beyond programming, I have an interest in **digital design and UI/UX**, particularly how visual elements and thoughtful interactions shape the user experience.
+
+</td>
+<td width="42%" align="center" valign="middle">
+
+<img src="images/aboutMe.gif" width="100%" alt="My workspace">
+
+</td>
+</tr>
 </table>
 
 ---
 
-<h2 align="center">02 / MY TOOLBOX</h2>
+<!-- ==================== FEATURED PROJECTS ==================== -->
 
-<p align="center"><b>LANGUAGES</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,cpp,python,java,js" />
-</p>
+<h2>02 / FEATURED PROJECTS <sub>✦</sub></h2>
 
-<p align="center"><b>WEB & FRAMEWORKS</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,html,css" />
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center"><b>DATABASES</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite" />
-</p>
+<h3>01. Pharmaceutical Management System</h3>
 
-<p align="center"><b>TOOLS & DESIGN</b></p>
+<sub>ASP.NET CORE MVC / C# / ENTITY FRAMEWORK / SQL SERVER</sub>
+
+A collaborative university project focused on developing a web-based pharmacy management system.
+
+My work involves application functionality, database operations, authentication and authorization, role-based access, and implementing features across the application.
+
+<sub>WEB DEVELOPMENT · DATABASE MANAGEMENT · TEAM COLLABORATION</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>02. SAFE BAND</h3>
+
+<sub>SHE SAFE ONLINE HACKATHON / DIGITAL SAFETY</sub>
+
+A digital safety prototype developed for the SheSafe Online Hackathon.
+
+Contributed to the interface and interaction design, exploring discreet safety features and accessible ways technology could support people in potentially unsafe situations.
+
+<sub>PROTOTYPING · UI DESIGN · SOCIAL IMPACT</sub>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>03. .NET MAUI Applications</h3>
+
+<sub>C# / .NET MAUI / SQLITE / SUPABASE / REST APIs</sub>
+
+A collection of mobile application projects exploring cross-platform development, interface implementation, local data management, and API integration.
+
+Worked with SQLite, Supabase, and REST APIs while developing application functionality.
+
+<sub>MOBILE DEVELOPMENT · API INTEGRATION</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>04. Design & Visual Experiments</h3>
+
+<sub>PHOTOSHOP / FIGMA / VISUAL DESIGN</sub>
+
+A collection of academic design work and creative experiments, including visual identities, business cards, brochures, and other graphic design materials.
+
+An opportunity to explore the visual side of digital products and communication.
+
+<sub>GRAPHIC DESIGN · VISUAL COMMUNICATION</sub>
+
+</td>
+</tr>
+</table>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,azure,visualstudio,vscode,figma,ps" />
+  <sub>MORE PROJECTS AND EXPERIMENTS COMING SOON...</sub>
 </p>
 
 ---
 
-<h2 align="center">03 / FEATURED PROJECTS</h2>
+<!-- ==================== MY TOOLBOX ==================== -->
+
+<h2 align="center">03 / MY TOOLBOX <sub>✦</sub></h2>
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01. Pharmaceutical Management System</h3>
-      <sub>ASP.NET CORE MVC / C# / SQL SERVER</sub>
-      <p>
-        A collaborative web application developed to support pharmacy management, including medicine inventory, orders, and user roles.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02. SAFE BAND</h3>
-      <sub>HACKATHON / DIGITAL SAFETY</sub>
-      <p>
-        A digital safety prototype developed for the SheSafe Online Hackathon, exploring discreet interactions and accessible safety features.
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03. .NET MAUI Applications</h3>
-      <sub>C# / .NET MAUI / SQLITE / REST APIs</sub>
-      <p>
-        Mobile application projects focused on interface development, local data management, and API integration.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>04. More Coming Soon...</h3>
-      <sub>PERSONAL PROJECTS / EXPERIMENTS</sub>
-      <p>
-        A growing collection of experiments, ideas, and projects documenting my learning journey.
-      </p>
-    </td>
-  </tr>
+<tr>
+<td width="42%" align="center" valign="middle">
+
+<img src="images/toolSection.gif" width="100%" alt="My workspace">
+
+</td>
+<td width="58%" valign="middle">
+
+<img src="[https://skillicons.dev/icons?i=cs,cpp,python,java,js](https://skillicons.dev/icons?i=cs,cpp,python,java,js)" alt="Programming languages">
+<img src="[https://skillicons.dev/icons?i=dotnet,html,css](https://skillicons.dev/icons?i=dotnet,html,css)" alt="Frameworks and web technologies">
+<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite](https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite)" alt="Databases">
+<img src="[https://skillicons.dev/icons?i=git,github,azure,visualstudio,vscode,figma,ps](https://skillicons.dev/icons?i=git,github,azure,visualstudio,vscode,figma,ps)" alt="Development and design tools">
+</td>
+</tr>
 </table>
 
 ---
 
-<h2 align="center">04 / CURRENTLY EXPLORING</h2>
+<!-- ==================== LEVELING UP ==================== -->
+
+<h2>04 / LEVELING UP ON <sub>✦</sub></h2>
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <ul>
-        <li>Artificial Intelligence & Machine Learning</li>
-        <li>Algorithms & Data Structures</li>
-        <li>Software Architecture</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <ul>
-        <li>UI/UX & Human-Centered Design</li>
-        <li>Clean Code & Best Practices</li>
-        <li>Creative Digital Experiences</li>
-      </ul>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+**TECHNICAL EXPLORATION**
+
+- Artificial Intelligence & Machine Learning
+- Algorithms & Data Structures
+- Software Architecture
+- Clean Code & Development Practices
+
+**CREATIVE EXPLORATION**
+
+- UI/UX Design
+- Human-Centered Design
+- Digital Experiences
+- Visual Design & Creativity
+
+</td>
+
+<td width="50%" valign="top">
+
+<p align="center">
+  
+  <img src="images/setUp.jpg" width="50%" alt="My personal computer setup">
+</p>
+<p align="center">
+  <sub>MY LITTLE CORNER OF THE WIRED</sub>
+</p>
+
+<p align="center">
+  <i>A little space for coding, creating, experimenting, and occasionally getting lost in the Wired.</i>
+</p>
+</td>
+</tr>
 </table>
 
 ---
+
+<!-- ==================== CONNECT ==================== -->
 
 <h2 align="center">STILL CONNECTED_</h2>
 
 <p align="center">
-  Always learning. Always building. Always exploring.
-  <br><br>
-  <sub>Thanks for stopping by!</sub>
+  <i>Always learning. Always building. Always exploring.</i>
 </p>
 
-<!-- OPTIONAL FOOTER BANNER -->
 <p align="center">
-  <img src="images/footer-banner.png" width="100%" alt="Y2K inspired footer">
+  <a href="[https://linkedin.com/in/belmaibrahimagic](https://linkedin.com/in/belmaibrahimagic)">LET'S CONNECT</a>
+  &nbsp; ✦ &nbsp;
+  <a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">EXPLORE MY GITHUB</a>
 </p>
+
+<p align="center">   <sub>THANKS FOR STOPPING BY // SEE YOU ON THE WIRED.</sub> </p>
+
+<p align="center">   <img src="images/footer.gif" width="100%" alt="Still connected"> </p>
