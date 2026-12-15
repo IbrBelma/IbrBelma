@@ -1,6 +1,6 @@
 <!-- HEADER -->
 <p align="center">
-  <img src="images/banner.png" width="100%" alt="Y2K inspired banner">
+  <img src="images/1797368081957735.gif" width="100%" alt="Y2K inspired banner">
 </p>
 
 <!-- INTRO -->
@@ -26,28 +26,28 @@
 <table>
   <tr>
     <td width="42%" align="center" valign="middle">
-      <img src="images/setup.webp" width="100%" alt="My workspace">
+      <img src="images/viber_image_2026-12-15_21-38-25-066.jpg" width="100%" alt="My workspace">
       <br>
       <sub>MY WORKSPACE // MY LITTLE CORNER OF THE WIRED</sub>
     </td>
     <td width="58%" valign="middle">
       <h2>01 / ABOUT ME</h2>
-      I'm a Software Engineering student at the University of Zenica, interested in building practical digital solutions and exploring the intersection of technology and creativity.
-
+      I'm a Software Engineering student at the University of Zenica, 
+      interested in building practical digital solutions and exploring the 
+      intersection of technology and creativity.
       <br><br>
-
-      My experience includes working on web and mobile applications, database functionality, and collaborative software projects.
-
+      My experience includes working on web and mobile applications, database functionality, 
+      and collaborative software projects.
       <br><br>
-
-      I enjoy understanding how things work, experimenting with new ideas, and turning concepts into functional products.
+      I enjoy understanding how things work, experimenting with new ideas, 
+      and turning concepts into functional products.
     </td>
   </tr>
 </table>
 
 ---
 
-<h2 align="center">02 / TECH STACK</h2>
+<h2 align="center">02 / MY TOOLBOX</h2>
 
 <p align="center"><b>LANGUAGES</b></p>
 <p align="center">
