@@ -135,10 +135,10 @@ An opportunity to explore the visual side of digital products and communication.
 </td>
 <td width="58%" valign="middle">
 
-<img src="[https://skillicons.dev/icons?i=cs,cpp,python,java,js](https://skillicons.dev/icons?i=cs,cpp,python,java,js)" alt="Programming languages">
-<img src="[https://skillicons.dev/icons?i=dotnet,html,css](https://skillicons.dev/icons?i=dotnet,html,css)" alt="Frameworks and web technologies">
-<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite](https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite)" alt="Databases">
-<img src="[https://skillicons.dev/icons?i=git,github,azure,visualstudio,vscode,figma,ps](https://skillicons.dev/icons?i=git,github,azure,visualstudio,vscode,figma,ps)" alt="Development and design tools">
+<img src="https://skillicons.dev/icons?i=cs,cpp,python,java,js" alt="Programming languages">
+<img src="https://skillicons.dev/icons?i=dotnet,html,css" alt="Frameworks and web technologies">
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite" alt="Databases">
+<img src="https://skillicons.dev/icons?i=git,github,azure,visualstudio,vscode,figma,ps" alt="Development and design tools">
 </td>
 </tr>
 </table>
